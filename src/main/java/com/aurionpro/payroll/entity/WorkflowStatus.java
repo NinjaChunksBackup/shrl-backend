@@ -1,0 +1,22 @@
+package com.aurionpro.payroll.entity;
+
+public enum WorkflowStatus {
+    PENDING,
+    APPROVED,
+    REJECTED,
+
+    PENDING_DOCUMENT_UPLOAD,
+    PENDING_ORG_APPROVAL,
+    PENDING_VERIFICATION,
+    VERIFIED,
+
+    ACTIVE,
+    INACTIVE,
+    DISABLED,
+
+    PENDING_APPROVAL,
+    PROCESSING,
+    COMPLETED,
+    FAILED,
+    COMPLETED_WITH_EXCEPTIONS
+}
